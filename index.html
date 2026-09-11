@@ -31,7 +31,7 @@
 <meta name="twitter:description" content="Нотариус Таракановский Л. Ф., ул. Казанская, 18. Пн–пт 09:00–19:00, сб 09:00–18:00. Наследство, доверенности, сделки, ООО. Запись: +7 (812) 315-25-23.">
 <meta name="twitter:image" content="https://kristall2002-art.github.io/notary-tarakanovsky/img/kazan_cathedral.jpg">
 <meta name="theme-color" content="#f8f8f8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23665230%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2243%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3E%D0%A2%D0%9B%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="img/logo.jpg">
 <!-- шрифты лежат внутри сайта: Google Fonts у российской аудитории режется -->
 <style>
 @font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/inter-400-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
@@ -126,6 +126,7 @@ html[data-theme="dark"] .btn-primary:hover{color:#17150f}
   border-bottom:1px solid var(--line2);transition:background .3s}
 .hdr-in{width:100%;max-width:1280px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mono-img{object-fit:contain;background:#fff;padding:2px;box-sizing:border-box}
 .mono{width:42px;height:42px;border-radius:12px;background:var(--accent-d);color:var(--on-accent);display:grid;place-items:center;
   font-family:var(--serif);font-size:20px;font-weight:600;flex:none;letter-spacing:.02em}
 .brand-t{display:flex;flex-direction:column;line-height:1.15;min-width:0}
@@ -707,7 +708,7 @@ html[data-hc="1"] :focus-visible{outline:3px solid #ffe14d;outline-offset:2px}
 <header class="hdr" id="hdr">
   <div class="hdr-in">
     <a class="brand" href="#home" data-go="home" aria-label="Нотариус Таракановский">
-      <span class="mono">ТЛ</span>
+      <img class="mono mono-img" src="img/logo.jpg" alt="Нотариус Таракановский" width="42" height="42">
       <span class="brand-t"><span class="brand-n">Нотариус Таракановский Л. Ф.</span><span class="brand-s">Санкт-Петербург · ул. Казанская, 18</span></span>
     </a>
     <ul class="nav" id="nav">
